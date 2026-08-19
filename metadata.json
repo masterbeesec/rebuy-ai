@@ -1,0 +1,7 @@
+{
+  "name": "ReBuy AI - Customer Retention & Repeat-Sales Platform",
+  "description": "AI-Powered Customer Retention, RFM Intelligence, Campaign Automation & Loyalty SaaS platform for maximizing repeat revenue.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
