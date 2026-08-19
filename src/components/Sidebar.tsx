@@ -151,7 +151,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ activeTab, setActiveTab }) => 
       </div>
 
       {/* User / Actor Footer Badge */}
-      <div className="p-3 border-t border-slate-800 bg-[#0B1120]">
+      <div className="p-3 border-t border-slate-800 bg-[#0B1120] space-y-2">
         <div className="flex items-center gap-2.5 p-2 bg-slate-800/60 rounded-lg border border-slate-700/40">
           <div className="w-7 h-7 rounded-md bg-indigo-900/80 border border-indigo-700/50 flex items-center justify-center text-xs font-mono font-bold text-indigo-300">
             {currentUserRole === 'super_admin' ? 'SA' : currentUserRole === 'business_owner' ? 'BO' : 'MA'}
@@ -164,6 +164,9 @@ export const Sidebar: React.FC<SidebarProps> = ({ activeTab, setActiveTab }) => 
               {currentUserRole.replace('_', ' ')}
             </div>
           </div>
+        </div>
+        <div className="text-center text-[10px] text-slate-500 font-mono">
+          © 2026 Master Bee Security Labs.
         </div>
       </div>
     </aside>

@@ -211,3 +211,8 @@ export const mongoConnectionOptions = {
 
 ## 📄 License
 This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
+
+---
+
+© 2026 Master Bee Security Labs. All rights reserved.
+

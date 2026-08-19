@@ -43,6 +43,12 @@ export default function App() {
           </main>
         </div>
 
+        {/* Global Footer */}
+        <footer className="border-t border-slate-200 bg-white px-6 py-2.5 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 font-mono">
+          <span>ReBuy AI — Retention & Repeat-Sales Platform</span>
+          <span>© 2026 Master Bee Security Labs. All rights reserved.</span>
+        </footer>
+
         {/* Global Onboarding Flow Modal */}
         <OnboardingModal />
       </div>
