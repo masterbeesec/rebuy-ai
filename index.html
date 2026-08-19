@@ -3,12 +3,32 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Google AI Studio App</title>
-    <meta name="description" content="An application built with Google AI Studio." />
-    <meta property="og:title" content="My Google AI Studio App" />
-    <meta property="og:description" content="An application built with Google AI Studio." />
+    <title>ReBuy AI — Customer Retention & Repeat-Sales Platform</title>
+    <meta name="description" content="Professional AI-Powered Customer Retention & Repeat-Sales Platform for E-Commerce & Shopify." />
+    <meta property="og:title" content="ReBuy AI — Customer Retention Platform" />
+    <meta property="og:description" content="AI-Powered Customer Retention & Repeat-Sales Platform for E-Commerce & Shopify." />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      // Compatibility guard: ensure window.fetch has a setter if runtime environments or extensions attempt assignment
+      (function() {
+        try {
+          var _fetch = window.fetch;
+          Object.defineProperty(window, 'fetch', {
+            get: function() {
+              return _fetch;
+            },
+            set: function(fn) {
+              _fetch = fn;
+            },
+            configurable: true,
+            enumerable: true
+          });
+        } catch (e) {
+          // Graceful fallback
+        }
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>
